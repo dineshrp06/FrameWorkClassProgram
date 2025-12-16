@@ -15,6 +15,7 @@ public class ClassA {
 		
 		Object[][] objects = new Object[][] {{"dinesh0607","Dineshrp06@gmail"}};
 		
+		
 		/*
 		 * objects[0][0]="dinesh0607"; objects[0][1]="Dineshrp06@gmail"; //
 		 * objects[1][0]="abi@gmail.com"; //objects[1][1]="abi@123";
